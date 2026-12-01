@@ -1,5 +1,6 @@
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
+from backend.database import driver
 
 app = FastAPI(
     title="AtmoGraph API",
@@ -16,20 +17,47 @@ def home():
 
 @app.get("/health")
 def health_check():
-    return {
-        "status": "healthy"
-    }
+    try:
+        driver.verify_connectivity()
+        return {"status": "healthy", "neo4j": "connected"}
+    except Exception as e:
+        raise HTTPException(status_code=503, detail=str(e))
 
 @app.get("/api/graph")
 def get_graph():
-    return {
-        "nodes": [
-            {"id": "S1", "name": "Supplier A", "type": "Supplier"},
-            {"id": "M1", "name": "Manufacturer A", "type": "Manufacturer"},
-            {"id": "P1", "name": "Port A", "type": "Port"}
-        ],
-        "edges": [
-            {"source": "S1", "target": "M1", "relationship": "SUPPLIES_TO"},
-            {"source": "M1", "target": "P1", "relationship": "SHIPS_THROUGH"}
-        ]
-    }
+    try:
+        records, _, _ = driver.execute_query(
+            "MATCH (a)-[r]->(b) RETURN a, r, b"
+        )
+
+        nodes = {}
+        edges = []
+
+        for record in records:
+            a = record["a"]
+            b = record["b"]
+            r = record["r"]
+
+            for node in [a, b]:
+                props = dict(node)
+                node_id = props.get("id", node.element_id)
+
+                nodes[node_id] = {
+                    "id": node_id,
+                    "name": props.get("name", "Unknown"),
+                    "type": next(iter(node.labels), "Unknown")
+                }
+
+            edges.append({
+                "source": dict(a).get("id", a.element_id),
+                "target": dict(b).get("id", b.element_id),
+                "relationship": r.type
+            })
+
+        return {
+            "nodes": list(nodes.values()),
+            "edges": edges
+        }
+
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
