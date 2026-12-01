@@ -1,0 +1,6 @@
+[
+  {"entity_id": "P_RTM", "type": "strike", "severity": 0.7,
+   "description": "Dockworkers strike at the Port of Rotterdam"},
+  {"entity_id": "S001", "type": "fire", "severity": 0.8,
+   "description": "Factory fire at Sinotech Components"}
+]
