@@ -1,0 +1,544 @@
+{
+ "nodes": [
+  {
+   "id": "P_SHA",
+   "name": "Port of Shanghai",
+   "type": "Port",
+   "country": "CN"
+  },
+  {
+   "id": "P_SZX",
+   "name": "Port of Shenzhen",
+   "type": "Port",
+   "country": "CN"
+  },
+  {
+   "id": "P_SIN",
+   "name": "Port of Singapore",
+   "type": "Port",
+   "country": "SG"
+  },
+  {
+   "id": "P_RTM",
+   "name": "Port of Rotterdam",
+   "type": "Port",
+   "country": "NL"
+  },
+  {
+   "id": "P_HAM",
+   "name": "Port of Hamburg",
+   "type": "Port",
+   "country": "DE"
+  },
+  {
+   "id": "P_ANR",
+   "name": "Port of Antwerp",
+   "type": "Port",
+   "country": "BE"
+  },
+  {
+   "id": "P_LAX",
+   "name": "Port of Los Angeles",
+   "type": "Port",
+   "country": "US"
+  },
+  {
+   "id": "P_NYC",
+   "name": "Port of New York",
+   "type": "Port",
+   "country": "US"
+  },
+  {
+   "id": "P_DXB",
+   "name": "Port of Dubai",
+   "type": "Port",
+   "country": "AE"
+  },
+  {
+   "id": "P_BOM",
+   "name": "Port of Mumbai",
+   "type": "Port",
+   "country": "IN"
+  },
+  {
+   "id": "S01",
+   "name": "Sinotech Components",
+   "type": "Supplier",
+   "country": "CN"
+  },
+  {
+   "id": "S02",
+   "name": "Shenzhen Circuits Ltd",
+   "type": "Supplier",
+   "country": "CN"
+  },
+  {
+   "id": "S03",
+   "name": "EuroSemi GmbH",
+   "type": "Supplier",
+   "country": "DE"
+  },
+  {
+   "id": "S04",
+   "name": "Nordic Display AB",
+   "type": "Supplier",
+   "country": "SE"
+  },
+  {
+   "id": "S05",
+   "name": "Pacific Chips Pte",
+   "type": "Supplier",
+   "country": "SG"
+  },
+  {
+   "id": "S06",
+   "name": "Gulf Metals LLC",
+   "type": "Supplier",
+   "country": "AE"
+  },
+  {
+   "id": "S07",
+   "name": "Mumbai Plastics",
+   "type": "Supplier",
+   "country": "IN"
+  },
+  {
+   "id": "S08",
+   "name": "Antwerp Chemicals",
+   "type": "Supplier",
+   "country": "BE"
+  },
+  {
+   "id": "S09",
+   "name": "Yangtze Batteries",
+   "type": "Supplier",
+   "country": "CN"
+  },
+  {
+   "id": "S10",
+   "name": "Delta Sensors Co",
+   "type": "Supplier",
+   "country": "CN"
+  },
+  {
+   "id": "S11",
+   "name": "Rhine Alloys GmbH",
+   "type": "Supplier",
+   "country": "DE"
+  },
+  {
+   "id": "S12",
+   "name": "Nordic Glass AB",
+   "type": "Supplier",
+   "country": "SE"
+  },
+  {
+   "id": "M01",
+   "name": "AmeriTech Electronics",
+   "type": "Manufacturer",
+   "country": "US",
+   "industry": "Consumer Electronics"
+  },
+  {
+   "id": "M02",
+   "name": "Atlantic Devices Inc",
+   "type": "Manufacturer",
+   "country": "US",
+   "industry": "Consumer Electronics"
+  },
+  {
+   "id": "M03",
+   "name": "Pacific Gadgets Corp",
+   "type": "Manufacturer",
+   "country": "US",
+   "industry": "Consumer Electronics"
+  },
+  {
+   "id": "M04",
+   "name": "AutoDrive Systems",
+   "type": "Manufacturer",
+   "country": "US",
+   "industry": "Automotive"
+  },
+  {
+   "id": "M05",
+   "name": "Liberty Motors",
+   "type": "Manufacturer",
+   "country": "US",
+   "industry": "Automotive"
+  },
+  {
+   "id": "M06",
+   "name": "MedTech Instruments",
+   "type": "Manufacturer",
+   "country": "US",
+   "industry": "Healthcare"
+  },
+  {
+   "id": "M07",
+   "name": "HomeSmart Appliances",
+   "type": "Manufacturer",
+   "country": "US",
+   "industry": "Home Appliances"
+  },
+  {
+   "id": "M08",
+   "name": "GridPower Equipment",
+   "type": "Manufacturer",
+   "country": "US",
+   "industry": "Energy"
+  }
+ ],
+ "edges": [
+  {
+   "source": "S01",
+   "target": "P_SHA",
+   "type": "SHIPS_VIA",
+   "transit_days": 2
+  },
+  {
+   "source": "S02",
+   "target": "P_SZX",
+   "type": "SHIPS_VIA",
+   "transit_days": 2
+  },
+  {
+   "source": "S03",
+   "target": "P_HAM",
+   "type": "SHIPS_VIA",
+   "transit_days": 2
+  },
+  {
+   "source": "S04",
+   "target": "P_RTM",
+   "type": "SHIPS_VIA",
+   "transit_days": 2
+  },
+  {
+   "source": "S05",
+   "target": "P_SIN",
+   "type": "SHIPS_VIA",
+   "transit_days": 2
+  },
+  {
+   "source": "S06",
+   "target": "P_DXB",
+   "type": "SHIPS_VIA",
+   "transit_days": 2
+  },
+  {
+   "source": "S07",
+   "target": "P_BOM",
+   "type": "SHIPS_VIA",
+   "transit_days": 2
+  },
+  {
+   "source": "S08",
+   "target": "P_ANR",
+   "type": "SHIPS_VIA",
+   "transit_days": 2
+  },
+  {
+   "source": "S09",
+   "target": "P_SHA",
+   "type": "SHIPS_VIA",
+   "transit_days": 2
+  },
+  {
+   "source": "S10",
+   "target": "P_SZX",
+   "type": "SHIPS_VIA",
+   "transit_days": 2
+  },
+  {
+   "source": "S11",
+   "target": "P_HAM",
+   "type": "SHIPS_VIA",
+   "transit_days": 2
+  },
+  {
+   "source": "S12",
+   "target": "P_RTM",
+   "type": "SHIPS_VIA",
+   "transit_days": 2
+  },
+  {
+   "source": "P_SHA",
+   "target": "P_LAX",
+   "type": "ROUTE",
+   "transit_days": 14
+  },
+  {
+   "source": "P_SZX",
+   "target": "P_LAX",
+   "type": "ROUTE",
+   "transit_days": 15
+  },
+  {
+   "source": "P_SHA",
+   "target": "P_SIN",
+   "type": "ROUTE",
+   "transit_days": 7
+  },
+  {
+   "source": "P_SZX",
+   "target": "P_SIN",
+   "type": "ROUTE",
+   "transit_days": 5
+  },
+  {
+   "source": "P_SIN",
+   "target": "P_DXB",
+   "type": "ROUTE",
+   "transit_days": 9
+  },
+  {
+   "source": "P_SIN",
+   "target": "P_RTM",
+   "type": "ROUTE",
+   "transit_days": 25
+  },
+  {
+   "source": "P_DXB",
+   "target": "P_RTM",
+   "type": "ROUTE",
+   "transit_days": 16
+  },
+  {
+   "source": "P_BOM",
+   "target": "P_DXB",
+   "type": "ROUTE",
+   "transit_days": 5
+  },
+  {
+   "source": "P_BOM",
+   "target": "P_RTM",
+   "type": "ROUTE",
+   "transit_days": 20
+  },
+  {
+   "source": "P_RTM",
+   "target": "P_NYC",
+   "type": "ROUTE",
+   "transit_days": 11
+  },
+  {
+   "source": "P_HAM",
+   "target": "P_NYC",
+   "type": "ROUTE",
+   "transit_days": 12
+  },
+  {
+   "source": "P_ANR",
+   "target": "P_NYC",
+   "type": "ROUTE",
+   "transit_days": 11
+  },
+  {
+   "source": "P_RTM",
+   "target": "P_HAM",
+   "type": "ROUTE",
+   "transit_days": 1
+  },
+  {
+   "source": "P_RTM",
+   "target": "P_ANR",
+   "type": "ROUTE",
+   "transit_days": 1
+  },
+  {
+   "source": "P_LAX",
+   "target": "M01",
+   "type": "DELIVERS_TO",
+   "transit_days": 3
+  },
+  {
+   "source": "P_LAX",
+   "target": "M03",
+   "type": "DELIVERS_TO",
+   "transit_days": 3
+  },
+  {
+   "source": "P_LAX",
+   "target": "M04",
+   "type": "DELIVERS_TO",
+   "transit_days": 3
+  },
+  {
+   "source": "P_LAX",
+   "target": "M07",
+   "type": "DELIVERS_TO",
+   "transit_days": 3
+  },
+  {
+   "source": "P_NYC",
+   "target": "M02",
+   "type": "DELIVERS_TO",
+   "transit_days": 3
+  },
+  {
+   "source": "P_NYC",
+   "target": "M04",
+   "type": "DELIVERS_TO",
+   "transit_days": 3
+  },
+  {
+   "source": "P_NYC",
+   "target": "M05",
+   "type": "DELIVERS_TO",
+   "transit_days": 3
+  },
+  {
+   "source": "P_NYC",
+   "target": "M06",
+   "type": "DELIVERS_TO",
+   "transit_days": 3
+  },
+  {
+   "source": "P_NYC",
+   "target": "M08",
+   "type": "DELIVERS_TO",
+   "transit_days": 3
+  },
+  {
+   "source": "S01",
+   "target": "M01",
+   "type": "SUPPLIES",
+   "volume": 5000,
+   "lead_time_days": 30
+  },
+  {
+   "source": "S01",
+   "target": "M03",
+   "type": "SUPPLIES",
+   "volume": 3000,
+   "lead_time_days": 30
+  },
+  {
+   "source": "S02",
+   "target": "M01",
+   "type": "SUPPLIES",
+   "volume": 2500,
+   "lead_time_days": 28
+  },
+  {
+   "source": "S02",
+   "target": "M03",
+   "type": "SUPPLIES",
+   "volume": 3500,
+   "lead_time_days": 28
+  },
+  {
+   "source": "S05",
+   "target": "M01",
+   "type": "SUPPLIES",
+   "volume": 2000,
+   "lead_time_days": 21
+  },
+  {
+   "source": "S05",
+   "target": "M03",
+   "type": "SUPPLIES",
+   "volume": 1500,
+   "lead_time_days": 21
+  },
+  {
+   "source": "S09",
+   "target": "M03",
+   "type": "SUPPLIES",
+   "volume": 2200,
+   "lead_time_days": 30
+  },
+  {
+   "source": "S09",
+   "target": "M07",
+   "type": "SUPPLIES",
+   "volume": 1000,
+   "lead_time_days": 30
+  },
+  {
+   "source": "S10",
+   "target": "M02",
+   "type": "SUPPLIES",
+   "volume": 1200,
+   "lead_time_days": 28
+  },
+  {
+   "source": "S03",
+   "target": "M04",
+   "type": "SUPPLIES",
+   "volume": 1200,
+   "lead_time_days": 21
+  },
+  {
+   "source": "S03",
+   "target": "M06",
+   "type": "SUPPLIES",
+   "volume": 900,
+   "lead_time_days": 21
+  },
+  {
+   "source": "S04",
+   "target": "M02",
+   "type": "SUPPLIES",
+   "volume": 1500,
+   "lead_time_days": 18
+  },
+  {
+   "source": "S12",
+   "target": "M02",
+   "type": "SUPPLIES",
+   "volume": 800,
+   "lead_time_days": 18
+  },
+  {
+   "source": "S06",
+   "target": "M05",
+   "type": "SUPPLIES",
+   "volume": 1100,
+   "lead_time_days": 24
+  },
+  {
+   "source": "S11",
+   "target": "M05",
+   "type": "SUPPLIES",
+   "volume": 1400,
+   "lead_time_days": 21
+  },
+  {
+   "source": "S07",
+   "target": "M07",
+   "type": "SUPPLIES",
+   "volume": 1300,
+   "lead_time_days": 26
+  },
+  {
+   "source": "S08",
+   "target": "M06",
+   "type": "SUPPLIES",
+   "volume": 700,
+   "lead_time_days": 20
+  },
+  {
+   "source": "S08",
+   "target": "M08",
+   "type": "SUPPLIES",
+   "volume": 900,
+   "lead_time_days": 20
+  },
+  {
+   "source": "S11",
+   "target": "M08",
+   "type": "SUPPLIES",
+   "volume": 800,
+   "lead_time_days": 21
+  },
+  {
+   "source": "S09",
+   "target": "M02",
+   "type": "SUPPLIES",
+   "volume": 1500,
+   "lead_time_days": 30
+  }
+ ]
+}

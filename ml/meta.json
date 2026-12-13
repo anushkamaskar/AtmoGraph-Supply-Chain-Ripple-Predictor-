@@ -1,0 +1,7 @@
+{
+ "val_mae_days": 1.531,
+ "baseline_mae_days": 2.518,
+ "scenarios": 4000,
+ "epochs": 60,
+ "nodes": 30
+}
