@@ -1,0 +1,4 @@
+# Optional: GNN training/inference and spaCy NER. Use Python 3.12 for the best wheel support.
+torch
+torch_geometric
+spacy
